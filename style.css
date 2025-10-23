@@ -1,0 +1,35 @@
+* {
+    margin: 50;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(161, 163, 121);
+}
+/*heading*/ 
+h1{
+    font-size: 100;
+   line-height: normal; 
+   color: rgb(168, 56, 78);
+   text-align: center;
+}
+h2{
+    font-size: 100;
+   line-height: normal; 
+   color: rgb(168, 56, 78);
+   text-align: center;
+}
+
+/*paragraph*/
+p {
+   line-height: normal;
+   margin-bottom: auto;
+   
+}
+
+
+
+
+
+
